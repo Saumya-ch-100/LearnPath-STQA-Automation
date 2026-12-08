@@ -1,0 +1,12 @@
+{
+  "name": "learnpath-cypress-e2e",
+  "version": "1.0.0",
+  "description": "Cypress E2E automation for LearnPath STQA major project",
+  "scripts": {
+    "cy:run": "cypress run --headless --browser electron",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}

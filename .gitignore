@@ -1,0 +1,21 @@
+# OS & IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Dependencies & Build Artifacts
+node_modules/
+target/
+dist/
+
+# Secrets / Environment Files
+LearnPath/backend/.env
+LearnPath/frontend/.env
+*.pem
+
+# Jenkins temp PIDs/logs
+backend-ci.log
+backend-ci.pid
+frontend-ci.log
+frontend-ci.pid

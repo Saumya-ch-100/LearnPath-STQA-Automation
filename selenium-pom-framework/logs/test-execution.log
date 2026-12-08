@@ -1,0 +1,58 @@
+2026-12-08 21:44:35.451 [main] INFO  com.learnpath.stqa.tests.TC01_AuthLoginTest - Initialized ChromeDriver (headless=true) targeting http://localhost:5173
+2026-12-08 21:44:35.459 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === START TEST: testProtectedRouteAndLoginFlow - Validate protected route redirect, invalid login rejection, and valid learner login ===
+2026-12-08 21:44:35.567 [main] INFO  com.learnpath.stqa.tests.TC01_AuthLoginTest - Provisioned isolated learner user: tc01_1796746475459@test.com
+2026-12-08 21:44:35.963 [main] INFO  com.learnpath.stqa.tests.TC01_AuthLoginTest - Verified protected route /dashboard redirects to /login
+2026-12-08 21:44:35.963 [main] INFO  com.learnpath.stqa.pages.LoginPage - Attempting login for tc01_1796746475459@test.com
+2026-12-08 21:44:36.300 [main] INFO  com.learnpath.stqa.tests.TC01_AuthLoginTest - Verified invalid login rejection without storing JWT token
+2026-12-08 21:44:36.416 [main] INFO  com.learnpath.stqa.pages.LoginPage - Opened Login page
+2026-12-08 21:44:36.416 [main] INFO  com.learnpath.stqa.pages.LoginPage - Attempting login for tc01_1796746475459@test.com
+2026-12-08 21:44:37.074 [main] INFO  com.learnpath.stqa.tests.TC01_AuthLoginTest - Verified valid learner login opens /dashboard
+2026-12-08 21:44:37.133 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === PASS TEST: testProtectedRouteAndLoginFlow ===
+2026-12-08 21:44:37.298 [main] INFO  com.learnpath.stqa.tests.TC01_AuthLoginTest - Closed ChromeDriver session
+2026-12-08 21:44:37.954 [main] INFO  com.learnpath.stqa.tests.TC02_RegistrationOnboardingTest - Initialized ChromeDriver (headless=true) targeting http://localhost:5173
+2026-12-08 21:44:37.955 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === START TEST: testLearnerRegistrationAndOnboarding - Verify new learner registration and 4-step onboarding setup flow ===
+2026-12-08 21:44:38.298 [main] INFO  com.learnpath.stqa.pages.RegisterPage - Opened Register page
+2026-12-08 21:44:38.298 [main] INFO  com.learnpath.stqa.pages.RegisterPage - Registering new learner: stqa_reg_1796746477955@test.com
+2026-12-08 21:44:40.248 [main] INFO  com.learnpath.stqa.pages.OnboardingPage - Completing 4-step learner onboarding
+2026-12-08 21:44:42.106 [main] INFO  com.learnpath.stqa.tests.TC02_RegistrationOnboardingTest - Verified registration + 4-step onboarding for stqa_reg_1796746477955@test.com
+2026-12-08 21:44:42.150 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === PASS TEST: testLearnerRegistrationAndOnboarding ===
+2026-12-08 21:44:42.267 [main] INFO  com.learnpath.stqa.tests.TC02_RegistrationOnboardingTest - Closed ChromeDriver session
+2026-12-08 21:44:42.849 [main] INFO  com.learnpath.stqa.tests.TC03_SkillProfileTest - Initialized ChromeDriver (headless=true) targeting http://localhost:5173
+2026-12-08 21:44:42.850 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === START TEST: testAddAndDeleteUserSkill - Add a new skill with proficiency levels and remove it on Skill Profile ===
+2026-12-08 21:44:42.962 [main] INFO  com.learnpath.stqa.tests.TC03_SkillProfileTest - Provisioned isolated learner user: tc03_1796746482851@test.com
+2026-12-08 21:44:43.193 [main] INFO  com.learnpath.stqa.pages.LoginPage - Opened Login page
+2026-12-08 21:44:43.194 [main] INFO  com.learnpath.stqa.pages.LoginPage - Attempting login for tc03_1796746482851@test.com
+2026-12-08 21:44:44.098 [main] INFO  com.learnpath.stqa.pages.SkillsPage - Adding skill 'React' (current=beginner, target=advanced)
+2026-12-08 21:44:44.672 [main] INFO  com.learnpath.stqa.pages.SkillsPage - Deleting skill 'React'
+2026-12-08 21:44:51.346 [main] INFO  com.learnpath.stqa.tests.TC03_SkillProfileTest - Verified full Skill Profile add/persist/delete flow
+2026-12-08 21:44:51.386 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === PASS TEST: testAddAndDeleteUserSkill ===
+2026-12-08 21:44:51.515 [main] INFO  com.learnpath.stqa.tests.TC03_SkillProfileTest - Closed ChromeDriver session
+2026-12-08 21:44:52.347 [main] INFO  com.learnpath.stqa.tests.TC04_LearningLogTest - Initialized ChromeDriver (headless=true) targeting http://localhost:5173
+2026-12-08 21:44:52.348 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === START TEST: testCreateLearningLogEntry - Create and verify a daily study log entry on Learning Log page ===
+2026-12-08 21:44:52.497 [main] INFO  com.learnpath.stqa.tests.TC04_LearningLogTest - Provisioned isolated learner user: tc04_1796746492348@test.com
+2026-12-08 21:44:52.724 [main] INFO  com.learnpath.stqa.pages.LoginPage - Opened Login page
+2026-12-08 21:44:52.724 [main] INFO  com.learnpath.stqa.pages.LoginPage - Attempting login for tc04_1796746492348@test.com
+2026-12-08 21:44:53.214 [main] INFO  com.learnpath.stqa.pages.SkillsPage - Adding skill 'Machine Learning' (current=beginner, target=intermediate)
+2026-12-08 21:44:53.691 [main] INFO  com.learnpath.stqa.pages.LearningLogPage - Creating learning log entry (90 min): Completed supervised regression lab 1796746493691
+2026-12-08 21:44:54.158 [main] INFO  com.learnpath.stqa.tests.TC04_LearningLogTest - Verified Learning Log entry creation and persistence
+2026-12-08 21:44:54.223 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === PASS TEST: testCreateLearningLogEntry ===
+2026-12-08 21:44:54.318 [main] INFO  com.learnpath.stqa.tests.TC04_LearningLogTest - Closed ChromeDriver session
+2026-12-08 21:44:54.880 [main] INFO  com.learnpath.stqa.tests.TC05_MilestonesTest - Initialized ChromeDriver (headless=true) targeting http://localhost:5173
+2026-12-08 21:44:54.880 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === START TEST: testCreateAndCompleteMilestone - Create a learning milestone with future target date and mark it complete ===
+2026-12-08 21:44:54.966 [main] INFO  com.learnpath.stqa.tests.TC05_MilestonesTest - Provisioned isolated learner user: tc05_1796746494880@test.com
+2026-12-08 21:44:55.178 [main] INFO  com.learnpath.stqa.pages.LoginPage - Opened Login page
+2026-12-08 21:44:55.178 [main] INFO  com.learnpath.stqa.pages.LoginPage - Attempting login for tc05_1796746494880@test.com
+2026-12-08 21:44:55.671 [main] INFO  com.learnpath.stqa.pages.MilestonesPage - Creating milestone 'Master Selenium POM 1796746495671'
+2026-12-08 21:44:55.933 [main] INFO  com.learnpath.stqa.pages.MilestonesPage - Marking milestone 'Master Selenium POM 1796746495671' as complete
+2026-12-08 21:44:56.106 [main] INFO  com.learnpath.stqa.tests.TC05_MilestonesTest - Verified Milestone creation and completion toggle
+2026-12-08 21:44:56.173 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === PASS TEST: testCreateAndCompleteMilestone ===
+2026-12-08 21:44:57.037 [main] INFO  com.learnpath.stqa.tests.TC05_MilestonesTest - Closed ChromeDriver session
+2026-12-08 21:44:57.656 [main] INFO  com.learnpath.stqa.tests.TC06_AdminSkillsCatalogTest - Initialized ChromeDriver (headless=true) targeting http://localhost:5173
+2026-12-08 21:44:57.656 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === START TEST: testAdminCreateSkillCatalogEntry - Authenticate as Admin and create a new skill in Admin Skills catalog ===
+2026-12-08 21:44:58.048 [main] INFO  com.learnpath.stqa.pages.LoginPage - Opened Login page
+2026-12-08 21:44:58.048 [main] INFO  com.learnpath.stqa.pages.LoginPage - Attempting login for admin@test.com
+2026-12-08 21:44:58.836 [main] INFO  com.learnpath.stqa.pages.AdminSkillsPage - Admin creating skill 'STQA_Playwright_1796746498836' in category 'Tools'
+2026-12-08 21:44:59.169 [main] INFO  com.learnpath.stqa.tests.TC06_AdminSkillsCatalogTest - Verified Admin login and catalog skill creation: STQA_Playwright_1796746498836
+2026-12-08 21:44:59.245 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - === PASS TEST: testAdminCreateSkillCatalogEntry ===
+2026-12-08 21:44:59.417 [main] INFO  com.learnpath.stqa.tests.TC06_AdminSkillsCatalogTest - Closed ChromeDriver session
+2026-12-08 21:44:59.593 [main] INFO  com.learnpath.stqa.listeners.ExtentTestListener - Flushed ExtentReport to reports/ExtentReport.html

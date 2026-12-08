@@ -1,0 +1,7 @@
+Defect ID,Module,Summary,Severity,Priority,Linked TC,Status,Environment
+DEF-01,Authentication (axiosClient.js),Failed login HTTP 401 triggers full page reload and wipes error alert banner,High,P1,TC-01,Open,macOS Chrome 158 / Node v24.8.0
+DEF-02,Admin Seed & Routing (seedUsers.js / LoginPage.jsx),Seeded Admin user redirected to /onboarding on initial login instead of /admin,High,P1,TC-06,Open,macOS Chrome 158 / MongoDB
+DEF-03,Authorization (AppRouter.jsx),Frontend /admin and /mentor routes lack client-side role guards for learners,Medium,P2,TC-06,Open,macOS Chrome 158
+DEF-04,Resource Library (BrowseResourcesModal.jsx),Resource type filter dropdown omits tutorial type created in Admin portal,Medium,P2,TC-CY-01,Open,macOS Chrome 158
+DEF-05,Learner CRUD Modals,Native blocking window.alert/window.confirm used instead of Toast/Modal components,Low,P3,TC-03 / TC-04 / TC-05,Open,macOS Chrome 158
+DEF-06,User Model (User.js),Duplicate Mongoose schema index warning emitted on email field during startup,Low,P3,JM-01,Open,Node v24.8.0 / Mongoose 8

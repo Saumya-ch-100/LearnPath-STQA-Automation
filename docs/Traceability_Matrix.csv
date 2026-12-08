@@ -1,0 +1,11 @@
+Req ID,Requirement Description,Module,Test Case ID,Tool,Automated Script / Method,Status,Defect ID
+REQ-01,Protected route redirect + invalid login rejection + valid learner login,Authentication,TC-01,Selenium POM,TC01_AuthLoginTest#testProtectedRouteAndLoginFlow,Pass,DEF-01
+REQ-02,New learner registration and 4-step onboarding wizard,Registration & Onboarding,TC-02,Selenium POM,TC02_RegistrationOnboardingTest#testLearnerRegistrationAndOnboarding,Pass,-
+REQ-03,Add skill with proficiency levels and delete skill with persistence,Skill Profile,TC-03,Selenium POM,TC03_SkillProfileTest#testAddAndDeleteUserSkill,Pass,DEF-05
+REQ-04,Create daily learning log entry with skill and notes persistence,Learning Logs,TC-04,Selenium POM,TC04_LearningLogTest#testCreateLearningLogEntry,Pass,DEF-05
+REQ-05,Create future-dated learning milestone and mark complete,Milestones,TC-05,Selenium POM,TC05_MilestonesTest#testCreateAndCompleteMilestone,Pass,DEF-05
+REQ-06,Admin authentication and skill catalog creation + search,Admin Catalog,TC-06,Selenium POM,TC06_AdminSkillsCatalogTest#testAdminCreateSkillCatalogEntry,Pass,DEF-02; DEF-03
+REQ-07,Learner resource browsing and enrollment E2E persistence,Resource Library,TC-CY-01,Cypress,cypress/e2e/learnpath_e2e.cy.js,Pass,DEF-04
+REQ-08,Auth & health API load test (30 threads x 3 loops),Performance - Auth,JM-01,JMeter,01_auth_login_load.jmx,Pass,DEF-06
+REQ-09,Read-heavy dashboard APIs stress test (50 threads x 2 loops),Performance - Read,JM-02,JMeter,02_dashboard_read_stress.jmx,Pass,-
+REQ-10,Learning log write spike test (40 threads / 2s ramp),Performance - Write,JM-03,JMeter,03_learning_logs_spike.jmx,Pass,-
