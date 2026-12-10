@@ -8,6 +8,7 @@
 node_modules/
 target/
 dist/
+jmeter-load-tests/results/*_report/
 
 # Secrets / Environment Files
 LearnPath/backend/.env
