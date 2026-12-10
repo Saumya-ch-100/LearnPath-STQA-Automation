@@ -4,7 +4,7 @@
   "private": true,
   "description": "Root runner for LearnPath backend, frontend, and STQA automation suites",
   "scripts": {
-    "start": "node -e \"const { spawn } = require('child_process'); const procs = [spawn('npm', ['start'], { cwd: 'LearnPath/backend', stdio: 'inherit' }), spawn('npm', ['run', 'dev', '--', '--host', '0.0.0.0', '--port', '5173'], { cwd: 'LearnPath/frontend', stdio: 'inherit' })]; const stop = () => { procs.forEach(p => p.kill('SIGTERM')); process.exit(0); }; process.on('SIGINT', stop); process.on('SIGTERM', stop);\"",
+    "start": "node scripts/start.js",
     "dev": "npm start",
     "test:selenium": "cd selenium-pom-framework && mvn clean test",
     "test:cypress": "cd cypress-e2e && npm run cy:run"
